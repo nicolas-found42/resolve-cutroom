@@ -1,0 +1,22 @@
+{
+ Tools = ordered() {
+  CutroomTrim = MacroOperator {
+   Inputs = ordered() {
+    MainInput1 = InstanceInput { SourceOp = "Trim", Source = "Input" },
+    Input1 = InstanceInput { SourceOp = "Trim", Source = "Gain", Name = "Gain", Default = 1 },
+    Input2 = InstanceInput { SourceOp = "Trim", Source = "Gamma", Name = "Midtones", Default = 1 },
+    Input3 = InstanceInput { SourceOp = "Trim", Source = "Contrast", Name = "Contrast", Default = 0 },
+    Input4 = InstanceInput { SourceOp = "Trim", Source = "Saturation", Name = "Saturation", Default = 1 },
+    Input5 = InstanceInput { SourceOp = "Trim", Source = "Blend", Name = "Mix", Default = 1 }
+   },
+   Outputs = { MainOutput1 = InstanceOutput { SourceOp = "Trim", Source = "Output" } },
+   ViewInfo = GroupInfo { Pos = { 0, 0 } },
+   Tools = ordered() {
+    Trim = BrightnessContrast {
+     Inputs = { Alpha = Input { Value = 0 } },
+     ViewInfo = OperatorInfo { Pos = { 0, 0 } }
+    }
+   }
+  }
+ }
+}

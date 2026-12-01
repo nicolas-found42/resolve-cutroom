@@ -1,0 +1,842 @@
+{
+  "asset_count": 20,
+  "asset_label_basis": "Editorial labels come from publishers, observed samples, or both. Stream details are from ffprobe.",
+  "assets": [
+    {
+      "author": "bellergy",
+      "bytes": 16096736,
+      "editorial_labels": [
+        "B-roll",
+        "drone",
+        "seascape",
+        "localized action",
+        "no audio"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "14.080000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "codec_name": "vp8",
+            "codec_type": "video",
+            "height": 1440,
+            "pix_fmt": "yuv420p",
+            "width": 2562
+          }
+        ]
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Aerial_Shot_Of_Sea_With_Speedboat.webm#Licensing",
+      "local_relative_path": "originals/aerial.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Aerial_Shot_Of_Sea_With_Speedboat.webm",
+      "sha256": "54ae5e5fc70a655c78605ff5e4d3570dc16f136af60baaa6d64a78733b36cacb",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aerial_Shot_Of_Sea_With_Speedboat.webm",
+      "title": "Aerial Shot Of Sea With Speedboat"
+    },
+    {
+      "author": "Netflix",
+      "bytes": 2533440911,
+      "editorial_labels": [
+        "live action",
+        "HDR",
+        "PQ",
+        "23.976 fps",
+        "dinner",
+        "body movement",
+        "fine texture",
+        "camera challenges"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "372.413708",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "24000/1001",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 2160,
+            "pix_fmt": "yuv420p",
+            "width": 4096
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/creative-commons-attribution-4-intl-public-license.txt",
+      "local_relative_path": "originals/chimera-dci4k-hdr.mp4",
+      "provenance_url": "https://opencontent.netflix.com/",
+      "sha256": "91fe0144daf6fc352e1e72e07f77d37ad5ae87a9cc00dc85fd4a2aa7b5c4b5e9",
+      "source_url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Chimera/Chimera_DCI4k2398p_HDR_P3PQ.mp4",
+      "title": "Chimera",
+      "usage_note": "Original distributed HDR reference file from official Netflix Open Content bucket. Publisher identifies PQ/HDR. The distributed stream has no ffprobe-visible transfer tag. Use as a source-profile judgment case rather than a transfer-metadata positive control."
+    },
+    {
+      "author": "Sotti",
+      "bytes": 40762443,
+      "editorial_labels": [
+        "high motion",
+        "subject tracking",
+        "pan",
+        "B-roll",
+        "daylight"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "21.149000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "50/1",
+            "codec_name": "vp8",
+            "codec_type": "video",
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "width": 1920
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "vorbis",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Furius_Baco_over_the_lake.webm#Licensing",
+      "local_relative_path": "originals/coaster.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Furius_Baco_over_the_lake.webm",
+      "sha256": "48d0aafa53a6b4d3a0c18f1713e774a902977c06bb6074227afc10af249ecce3",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Furius_Baco_over_the_lake.webm",
+      "title": "Furius Baco over the lake"
+    },
+    {
+      "author": "Blender Studio (Netflix Open Content HDR edition)",
+      "bytes": 729482878,
+      "editorial_labels": [
+        "animation",
+        "HDR",
+        "landscape",
+        "dialogue",
+        "dramatic lighting",
+        "movement"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "758.758000",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "24000/1001",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 858,
+            "pix_fmt": "yuv420p",
+            "width": 2048
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://opencontent.netflix.com/",
+      "local_relative_path": "originals/cosmos-laundromat.mp4",
+      "provenance_url": "https://opencontent.netflix.com/",
+      "sha256": "4762d0d77ce6c09371032e0c6b4dbda8ad781237b5264829857eefeed7a3b40a",
+      "source_url": "https://s3.amazonaws.com/download.opencontent.netflix.com/CosmosLaundromat/CosmosLaundromat_2k24p_HDR_P3PQ.mp4",
+      "title": "Cosmos Laundromat: First Cycle"
+    },
+    {
+      "author": "NASA Science",
+      "bytes": 9544979,
+      "editorial_labels": [
+        "speech",
+        "documentary",
+        "interview",
+        "B-roll",
+        "archival",
+        "graphics"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "155.690000",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "2997/50",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 270,
+            "pix_fmt": "yuv420p",
+            "width": 480
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "NASA Media Usage Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "local_relative_path": "originals/lloyd-nasa.m4v",
+      "provenance_url": "https://science.nasa.gov/resource/through-the-eyes-of-scientists-meet-lloyd-french/",
+      "sha256": "0686d4886a15ffcea614ad5c9084b176c347b1217428ba619b1aa9e1eefa4a97",
+      "source_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/t/TTEOS_French480x270-1.m4v",
+      "title": "Through the Eyes of Scientists — Meet Lloyd French",
+      "usage_note": "Local validation only. Includes identifiable people and a visible third-party encoder watermark."
+    },
+    {
+      "author": "Netflix",
+      "bytes": 850587087,
+      "editorial_labels": [
+        "live action",
+        "HDR",
+        "PQ",
+        "59.94 fps",
+        "low light",
+        "dialogue",
+        "graded highlights",
+        "noir"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "718.934883",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "60000/1001",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 2160,
+            "pix_fmt": "yuv420p",
+            "width": 3840
+          }
+        ]
+      },
+      "license": "CC-BY-4.0",
+      "license_url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Meridian/creative-commons-attribution-4-intl-public-license.txt",
+      "local_relative_path": "originals/meridian-uhd-hdr.mp4",
+      "provenance_url": "https://opencontent.netflix.com/",
+      "sha256": "e14ff5ab8ce4cc90269e8ed45babcf6e25d7a073b71438b3e7ffee5901a7177e",
+      "source_url": "https://s3.amazonaws.com/download.opencontent.netflix.com/Meridian/Meridian_UHD4k5994_HDR_P3PQ.mp4",
+      "title": "Meridian",
+      "usage_note": "Original distributed HDR reference file from official Netflix Open Content bucket. Publisher identifies PQ/HDR. The distributed stream has no ffprobe-visible transfer tag. Use as a source-profile judgment case rather than a transfer-metadata positive control."
+    },
+    {
+      "author": "Elvis Deane",
+      "bytes": 15171869,
+      "editorial_labels": [
+        "B-roll",
+        "quiet",
+        "dark detail",
+        "texture",
+        "nature"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "26.077000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "24000/1001",
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "height": 2160,
+            "pix_fmt": "yuv420p",
+            "width": 3840
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "opus",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mossy_Tree_CC0.webm#Licensing",
+      "local_relative_path": "originals/moss.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Mossy_Tree_CC0.webm",
+      "sha256": "369dd3d76124bdcdeea09b54794c284a44e98b147f62618a16f3bc9b0f814c8f",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mossy_Tree_CC0.webm",
+      "title": "Mossy Tree CC0"
+    },
+    {
+      "author": "Taurus Media Technik and Technische Universität München",
+      "bytes": 1166402286,
+      "editorial_labels": [
+        "urban",
+        "pedestrians",
+        "occlusion",
+        "crowd",
+        "static camera",
+        "ambient activity"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "15.000000",
+          "format_name": "yuv4mpegpipe"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "codec_name": "rawvideo",
+            "codec_type": "video",
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "width": 1920
+          }
+        ]
+      },
+      "license": "No copyright or restrictions stated by source",
+      "license_url": "https://media.xiph.org/video/derf/ftp.ldv.e-technik.tu-muenchen.de/pub/test_sequences/1080p/ReadMe_1080p.txt",
+      "local_relative_path": "originals/munich-pedestrian-area.y4m",
+      "provenance_url": "https://media.xiph.org/video/derf/",
+      "sha256": "1c18cd50fec7dcfa6087564ed56343a99ff955ecfca70de91a5dbedae329353a",
+      "source_url": "https://media.xiph.org/video/derf/y4m/pedestrian_area_1080p25.y4m",
+      "title": "Pedestrian Area",
+      "usage_note": "Native 1080p25 test sequence in YUV4MPEG2 container. Signed creator credits are in the source readme."
+    },
+    {
+      "author": "Taurus Media Technik and Technische Universität München",
+      "bytes": 973557114,
+      "editorial_labels": [
+        "urban",
+        "low light",
+        "evening",
+        "gradual zoom out",
+        "regular structures"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "12.520000",
+          "format_name": "yuv4mpegpipe"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "codec_name": "rawvideo",
+            "codec_type": "video",
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "width": 1920
+          }
+        ]
+      },
+      "license": "No copyright or restrictions stated by source",
+      "license_url": "https://media.xiph.org/video/derf/ftp.ldv.e-technik.tu-muenchen.de/pub/test_sequences/1080p/ReadMe_1080p.txt",
+      "local_relative_path": "originals/munich-station-evening.y4m",
+      "provenance_url": "https://media.xiph.org/video/derf/",
+      "sha256": "4f85b06d430ac9b47c778be1736a27d200f115669c175dc0b8b823e6ca163ee1",
+      "source_url": "https://media.xiph.org/video/derf/y4m/station2_1080p25.y4m",
+      "title": "Station 2",
+      "usage_note": "Native 1080p25 test sequence in YUV4MPEG2 container. Signed creator credits are in the source readme."
+    },
+    {
+      "author": "NASA / Johnson Space Center",
+      "bytes": 51267477,
+      "editorial_labels": [
+        "interview",
+        "speech",
+        "rapid Q-and-A",
+        "presenter"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "76.743333",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "60000/1001",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "color_primaries": "bt709",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "height": 720,
+            "pix_fmt": "yuv420p",
+            "width": 1280
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "NASA Media Usage Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "local_relative_path": "originals/nasa-andrew-morgan-60-seconds.mp4",
+      "provenance_url": "https://images.nasa.gov/details/jsc2019m000387_T_Minus_60_Seconds_With_Andrew_Morgan_MP4",
+      "sha256": "87d197b4cfc546e0a3a86a434621c60a9bf7bac52020da2a80cadb6db0358777",
+      "source_url": "https://images-assets.nasa.gov/video/jsc2019m000387_T_Minus_60_Seconds_With_Andrew_Morgan_MP4/jsc2019m000387_T_Minus_60_Seconds_With_Andrew_Morgan_MP4~orig.mp4",
+      "title": "T-60 Seconds with Andrew Morgan",
+      "usage_note": "Educational and informational local validation. NASA identifiers, identifiable individuals and third-party content may have additional restrictions."
+    },
+    {
+      "author": "NASA / Johnson Space Center",
+      "bytes": 4166622077,
+      "editorial_labels": [
+        "landscape",
+        "orbital B-roll",
+        "4K",
+        "night",
+        "slow motion",
+        "high dynamic range scene content"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "3000.330667",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "30000/1001",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 2160,
+            "pix_fmt": "yuv420p",
+            "width": 4096
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "NASA Media Usage Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "local_relative_path": "originals/nasa-earth-expedition-65.mp4",
+      "provenance_url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+      "sha256": "5156e9cbb22f16e7707fa4e5d75586c0c41b297aa4a698d97c7caa34fcffbae0",
+      "source_url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
+      "title": "Earth from Space in 4K – Expedition 65 Edition",
+      "usage_note": "Educational and informational local validation. NASA identifiers, identifiable individuals and third-party content may have additional restrictions."
+    },
+    {
+      "author": "NASA / Johnson Space Center",
+      "bytes": 2229473996,
+      "editorial_labels": [
+        "interview",
+        "speech",
+        "presenter",
+        "4K",
+        "studio",
+        "talking head"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "1662.661000",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "24000/1001",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 2160,
+            "pix_fmt": "yuv420p",
+            "width": 3840
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "NASA Media Usage Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "local_relative_path": "originals/nasa-jasmin-moghbeli-interview.mp4",
+      "provenance_url": "https://images.nasa.gov/details/jsc2023m000156_NASAs_SpaceX_Crew-7_Jasmin_Moghbeli_Interview_Resource_Reel_230824-MP4-4K",
+      "sha256": "1b848dfa6ffb5cfb5c0be718076d72ba05755ebde0c69ba1b5d87e4087efa7cb",
+      "source_url": "https://images-assets.nasa.gov/video/jsc2023m000156_NASAs_SpaceX_Crew-7_Jasmin_Moghbeli_Interview_Resource_Reel_230824-MP4-4K/jsc2023m000156_NASAs_SpaceX_Crew-7_Jasmin_Moghbeli_Interview_Resource_Reel_230824-MP4-4K~orig.mp4",
+      "title": "NASA’s SpaceX Crew-7 Jasmin Moghbeli Interview Resource Reel",
+      "usage_note": "Educational and informational local validation. NASA identifiers, identifiable individuals and third-party content may have additional restrictions."
+    },
+    {
+      "author": "ssimple",
+      "bytes": 238090749,
+      "editorial_labels": [
+        "nature",
+        "documentary",
+        "film grain",
+        "wildlife",
+        "detail"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "209.475000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "15075/628",
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "color_primaries": "bt709",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "height": 2100,
+            "pix_fmt": "yuv420p",
+            "width": 2890
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "opus",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC-BY-3.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Kodak_16mm_film_(nature_documentary)_-_Nature_of_Australia.webm#Licensing",
+      "local_relative_path": "originals/nature-of-australia.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Kodak_16mm_film_(nature_documentary)_-_Nature_of_Australia.webm",
+      "sha256": "bf76e85da447c48ab3fe49c62b8d2b71ec2de3996c49535028dc18cad5505c95",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kodak_16mm_film_%28nature_documentary%29_-_Nature_of_Australia.webm",
+      "title": "Kodak 16mm film (nature documentary) - Nature of Australia"
+    },
+    {
+      "author": "Warner Bros. Pictures",
+      "bytes": 758924276,
+      "editorial_labels": [
+        "historic",
+        "black and white",
+        "silent-era",
+        "cinematic",
+        "film grain",
+        "low light"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "5293.461000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "30/1",
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "color_primaries": "bt470bg",
+            "color_space": "smpte170m",
+            "color_transfer": "bt709",
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "width": 1352
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "opus",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "PDM-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Old_San_Francisco_(1927).webm#Licensing",
+      "local_relative_path": "originals/old-san-francisco.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Old_San_Francisco_(1927).webm",
+      "sha256": "e2e9b7273c599a966ba64e050b118798f66f34cb7ad9cdf4bd7b60caa9e5a2ec",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Old_San_Francisco_%281927%29.webm",
+      "title": "Old San Francisco (1927)",
+      "usage_note": "Film copyright status is US public domain per Commons. Local testing only, including synchronized soundtrack."
+    },
+    {
+      "author": "Anirudh, Anish and Tarun",
+      "bytes": 3580384,
+      "editorial_labels": [
+        "speech",
+        "wide presenter",
+        "vertical",
+        "incidental bystanders"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "8.594000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "19001/317",
+            "codec_name": "av1",
+            "codec_type": "video",
+            "color_primaries": "bt709",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "height": 832,
+            "pix_fmt": "yuv420p",
+            "width": 464
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "vorbis",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tarun_speaking_01.webm#Licensing",
+      "local_relative_path": "originals/presenter.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Tarun_speaking_01.webm",
+      "sha256": "a4e75184cd887a6218d4262d258b41f9714968bef2798a1145ad97c24578dd98",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tarun_speaking_01.webm",
+      "title": "Tarun speaking 01"
+    },
+    {
+      "author": "Yoshi Canopus",
+      "bytes": 15122351,
+      "editorial_labels": [
+        "B-roll",
+        "vertical",
+        "landscape",
+        "slow camera tilt"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "12.803000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "30/1",
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "color_primaries": "bt470bg",
+            "color_transfer": "smpte170m",
+            "height": 1280,
+            "pix_fmt": "yuv420p",
+            "width": 720
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "opus",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tedori_River_Gorge_%28Video%29.webm#Licensing",
+      "local_relative_path": "originals/river.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Tedori_River_Gorge_%28Video%29.webm",
+      "sha256": "ab8fe253c4350accd852d6971f3c8b121e7240fa7d35c53c7d35b632b3bcac3d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tedori_River_Gorge_%28Video%29.webm",
+      "title": "Tedori River Gorge (Video)"
+    },
+    {
+      "author": "Netflix (animation) and Dolby Laboratories (test encoding)",
+      "bytes": 143530356,
+      "editorial_labels": [
+        "animation",
+        "Dolby Vision",
+        "HLG",
+        "high contrast",
+        "motion",
+        "graded highlights"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "263.083333",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "codec_name": "hevc",
+            "codec_type": "video",
+            "color_primaries": "bt2020",
+            "color_space": "bt2020nc",
+            "color_transfer": "arib-std-b67",
+            "height": 1080,
+            "pix_fmt": "yuv420p10le",
+            "side_data_list": [
+              {}
+            ],
+            "width": 1920
+          }
+        ]
+      },
+      "license": "CC-BY-4.0 (Netflix source); distributed by Dolby as test content",
+      "license_url": "https://opencontent.netflix.com/",
+      "local_relative_path": "originals/sol-levante-dolby-vision-hlg.mp4",
+      "provenance_url": "https://github.com/DolbyLaboratories/dolby-vision-contents/tree/957c53ac160e11ae581aa1f4fe811a8ad6cf27df/SolLevante_Netflix",
+      "sha256": "d81d4c17958946796f30ca28a57776cee187a421649058767c8496cbc1e469bf",
+      "source_url": "https://media.githubusercontent.com/media/DolbyLaboratories/dolby-vision-contents/957c53ac160e11ae581aa1f4fe811a8ad6cf27df/SolLevante_Netflix/BL_RPU_dvhe-08-84_1920x1080%4024fps_0_6313.mp4",
+      "title": "Sol Levante — Dolby Vision profile 8.4",
+      "upstream_sha256": "d81d4c17958946796f30ca28a57776cee187a421649058767c8496cbc1e469bf",
+      "usage_note": "Public Dolby encoded rendition of Netflix Open Content source, used for playback and tagging QA. No video redistribution."
+    },
+    {
+      "author": "Samson Ssemakadde",
+      "bytes": 8061973,
+      "editorial_labels": [
+        "sport",
+        "swimming",
+        "240p",
+        "crowd",
+        "short"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "21.403000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "codec_name": "vp8",
+            "codec_type": "video",
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "width": 320
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "vorbis",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Swimming_tournament.webm#Licensing",
+      "local_relative_path": "originals/swimming-tournament.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Swimming_tournament.webm",
+      "sha256": "3e33331c830f2714ef2497388c56bc28d1a0c1b26dbca92a1638c208cc97b6e7",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Swimming_tournament.webm",
+      "title": "Swimming tournament"
+    },
+    {
+      "author": "Blender Foundation",
+      "bytes": 372178639,
+      "editorial_labels": [
+        "live action",
+        "VFX",
+        "dialogue",
+        "action",
+        "urban",
+        "low light",
+        "cuts"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "734.166667",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "codec_name": "h264",
+            "codec_type": "video",
+            "height": 534,
+            "pix_fmt": "yuv420p",
+            "width": 1280
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "mp3",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC-BY-3.0",
+      "license_url": "https://mango.blender.org/about/",
+      "local_relative_path": "originals/tears-of-steel.mov",
+      "provenance_url": "https://studio.blender.org/films/tears-of-steel/",
+      "sha256": "efa9062d9cdb7a338e40ad530dfdf234806743f29ae6a1a136b97ece4e588e8f",
+      "source_url": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+      "title": "Tears of Steel",
+      "usage_note": "Film is CC BY 3.0 with original credit scroll preserved. Its separately distributed soundtrack files have distinct terms."
+    },
+    {
+      "author": "Mad Jack",
+      "bytes": 121824647,
+      "editorial_labels": [
+        "sport",
+        "trail running",
+        "people in action",
+        "woodland",
+        "fast subject motion"
+      ],
+      "ffprobe": {
+        "format": {
+          "duration": "170.995000",
+          "format_name": "matroska,webm"
+        },
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "avg_frame_rate": "1199/50",
+            "codec_name": "vp8",
+            "codec_type": "video",
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "width": 1920
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "codec_name": "vorbis",
+            "codec_type": "audio"
+          }
+        ]
+      },
+      "license": "CC-BY-3.0",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Trail_running_in_Spain.webm#Licensing",
+      "local_relative_path": "originals/trail-running-spain.webm",
+      "provenance_url": "https://commons.wikimedia.org/wiki/File:Trail_running_in_Spain.webm",
+      "sha256": "47a8e83eb52371b4c5e21e81c9340bdb93efb9fb3db9365d4550cb70da8b5c47",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Trail_running_in_Spain.webm",
+      "title": "Trail running in Spain"
+    }
+  ],
+  "conservative_transfer_reservations_bytes": 15815872653,
+  "download_cap_bytes": 20000000000,
+  "format_version": 1,
+  "media_redistributed": false,
+  "purpose": "Local editorial analysis and color grading validation",
+  "title": "Cutroom reference corpus",
+  "verified_original_bytes": 14443723228
+}
